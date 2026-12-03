@@ -4,9 +4,9 @@ I'm Daniel, a Cloud Architect and Developer working with Kubernetes and other cl
 
 #### 👷 My latest contributions
 
-- [ironcore-dev/ceph-provider](https://github.com/ironcore-dev/ceph-provider) - Ceph provider implementation of the IronCore storage interface (today)
-- [neonephos/account-administration](https://github.com/neonephos/account-administration) - Information, Automation and Setup for the NeoNephos Enterprise and Organization Accounts (1 day ago)
-- [ironcore-dev/community](https://github.com/ironcore-dev/community) - Governance documentation and automation (1 week ago)
+- [ironcore-dev/ironcore-dev.github.io](https://github.com/ironcore-dev/ironcore-dev.github.io) - IronCore Project Landing Page and Documentation (today)
+- [ironcore-dev/ceph-provider](https://github.com/ironcore-dev/ceph-provider) - Ceph provider implementation of the IronCore storage interface (1 day ago)
+- [neonephos/account-administration](https://github.com/neonephos/account-administration) - Information, Automation and Setup for the NeoNephos Enterprise and Organization Accounts (2 days ago)
 
 #### 🌱 My latest projects
 
