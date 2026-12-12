@@ -16,6 +16,6 @@ I'm Daniel, a Cloud Architect and Developer working with Kubernetes and other cl
 
 #### 🔭 Latest releases I've contributed to
 
-- [rook/rook](https://github.com/rook/rook) ([v1.21.4](https://github.com/rook/rook/releases/tag/v1.21.4), 2 days ago) - Storage Orchestration for Kubernetes
-- [ironcore-dev/metal-operator](https://github.com/ironcore-dev/metal-operator) ([v0.8.1](https://github.com/ironcore-dev/metal-operator/releases/tag/v0.8.1), 4 days ago) - Kubernetes operator for automating bare metal server discovery and provisioning
+- [rook/rook](https://github.com/rook/rook) ([v1.21.4](https://github.com/rook/rook/releases/tag/v1.21.4), 3 days ago) - Storage Orchestration for Kubernetes
+- [ironcore-dev/metal-operator](https://github.com/ironcore-dev/metal-operator) ([v0.8.1](https://github.com/ironcore-dev/metal-operator/releases/tag/v0.8.1), 5 days ago) - Kubernetes operator for automating bare metal server discovery and provisioning
 - [ironcore-dev/cloud-hypervisor-provider](https://github.com/ironcore-dev/cloud-hypervisor-provider) ([cloud-hypervisor-fw_cfg](https://github.com/ironcore-dev/cloud-hypervisor-provider/releases/tag/cloud-hypervisor-fw_cfg), 3 weeks ago) - Cloud-hypervisor provider implementation of the IronCore compute interface
