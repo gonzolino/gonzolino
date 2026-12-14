@@ -16,6 +16,6 @@ I'm Daniel, a Cloud Architect and Developer working with Kubernetes and other cl
 
 #### 🔭 Latest releases I've contributed to
 
-- [rook/rook](https://github.com/rook/rook) ([v1.21.4](https://github.com/rook/rook/releases/tag/v1.21.4), 4 days ago) - Storage Orchestration for Kubernetes
-- [ironcore-dev/metal-operator](https://github.com/ironcore-dev/metal-operator) ([v0.8.1](https://github.com/ironcore-dev/metal-operator/releases/tag/v0.8.1), 6 days ago) - Kubernetes operator for automating bare metal server discovery and provisioning
-- [ironcore-dev/cloud-hypervisor-provider](https://github.com/ironcore-dev/cloud-hypervisor-provider) ([cloud-hypervisor-fw_cfg](https://github.com/ironcore-dev/cloud-hypervisor-provider/releases/tag/cloud-hypervisor-fw_cfg), 3 weeks ago) - Cloud-hypervisor provider implementation of the IronCore compute interface
+- [ironcore-dev/dpservice](https://github.com/ironcore-dev/dpservice) ([v0.4.3](https://github.com/ironcore-dev/dpservice/releases/tag/v0.4.3), today) - DPDK based fast Dataplane / L3 router / SDN enabler, installable on compute nodes / SmartNICs
+- [ironcore-dev/metalnet](https://github.com/ironcore-dev/metalnet) ([v0.4.1](https://github.com/ironcore-dev/metalnet/releases/tag/v0.4.1), today) - Kubernetes controller managing dpservice networking resources
+- [ironcore-dev/boot-operator](https://github.com/ironcore-dev/boot-operator) ([v0.4.0](https://github.com/ironcore-dev/boot-operator/releases/tag/v0.4.0), today) - Kubernetes-based controller to manage Boot Infrastructure e.g. HTTPBoot, IPXEBoot
