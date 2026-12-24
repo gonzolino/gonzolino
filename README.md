@@ -4,8 +4,8 @@ I'm Daniel, a Cloud Architect and Developer working with Kubernetes and other cl
 
 #### 👷 My latest contributions
 
-- [ironcore-dev/gardener-extension-provider-ironcore](https://github.com/ironcore-dev/gardener-extension-provider-ironcore) - Gardener extension controller for the IronCore cloud provider (6 days ago)
-- [ironcore-dev/ironcore-dev.github.io](https://github.com/ironcore-dev/ironcore-dev.github.io) - IronCore Project Landing Page and Documentation (2 weeks ago)
+- [ironcore-dev/gardener-extension-provider-ironcore](https://github.com/ironcore-dev/gardener-extension-provider-ironcore) - Gardener extension controller for the IronCore cloud provider (1 week ago)
+- [ironcore-dev/ironcore-dev.github.io](https://github.com/ironcore-dev/ironcore-dev.github.io) - IronCore Project Landing Page and Documentation (3 weeks ago)
 - [ironcore-dev/ceph-provider](https://github.com/ironcore-dev/ceph-provider) - Ceph provider implementation of the IronCore storage interface (3 weeks ago)
 
 #### 🌱 My latest projects
@@ -16,6 +16,6 @@ I'm Daniel, a Cloud Architect and Developer working with Kubernetes and other cl
 
 #### 🔭 Latest releases I've contributed to
 
-- [ironcore-dev/cluster-api-provider-ironcore-metal](https://github.com/ironcore-dev/cluster-api-provider-ironcore-metal) ([v0.3.0](https://github.com/ironcore-dev/cluster-api-provider-ironcore-metal/releases/tag/v0.3.0), 1 day ago) - Cluster API implementation for IronCore bare metal
-- [ironcore-dev/FeDHCP](https://github.com/ironcore-dev/FeDHCP) ([v0.8.8](https://github.com/ironcore-dev/FeDHCP/releases/tag/v0.8.8), 1 day ago) - 
-- [ironcore-dev/libvirt-provider](https://github.com/ironcore-dev/libvirt-provider) ([v0.7.0](https://github.com/ironcore-dev/libvirt-provider/releases/tag/v0.7.0), 1 day ago) - Libvirt provider implementation of the IronCore compute interface
+- [ironcore-dev/cluster-api-provider-ironcore-metal](https://github.com/ironcore-dev/cluster-api-provider-ironcore-metal) ([v0.3.0](https://github.com/ironcore-dev/cluster-api-provider-ironcore-metal/releases/tag/v0.3.0), 2 days ago) - Cluster API implementation for IronCore bare metal
+- [ironcore-dev/FeDHCP](https://github.com/ironcore-dev/FeDHCP) ([v0.8.8](https://github.com/ironcore-dev/FeDHCP/releases/tag/v0.8.8), 2 days ago) - 
+- [ironcore-dev/libvirt-provider](https://github.com/ironcore-dev/libvirt-provider) ([v0.7.0](https://github.com/ironcore-dev/libvirt-provider/releases/tag/v0.7.0), 2 days ago) - Libvirt provider implementation of the IronCore compute interface
