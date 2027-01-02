@@ -5,7 +5,7 @@ I'm Daniel, a Cloud Architect and Developer working with Kubernetes and other cl
 #### 👷 My latest contributions
 
 - [ironcore-dev/gardener-extension-provider-ironcore](https://github.com/ironcore-dev/gardener-extension-provider-ironcore) - Gardener extension controller for the IronCore cloud provider (2 weeks ago)
-- [ironcore-dev/ironcore-dev.github.io](https://github.com/ironcore-dev/ironcore-dev.github.io) - IronCore Project Landing Page and Documentation (4 weeks ago)
+- [ironcore-dev/ironcore-dev.github.io](https://github.com/ironcore-dev/ironcore-dev.github.io) - IronCore Project Landing Page and Documentation (1 month ago)
 - [ironcore-dev/ceph-provider](https://github.com/ironcore-dev/ceph-provider) - Ceph provider implementation of the IronCore storage interface (1 month ago)
 
 #### 🌱 My latest projects
